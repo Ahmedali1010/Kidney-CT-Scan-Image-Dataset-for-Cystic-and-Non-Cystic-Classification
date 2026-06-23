@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+authors:
+  - family-names: "Ali"
+    given-names: "Ahmad"
+   orcid: "https://orcid.org/0009-0008-1629-2059"
+title: "Kidney CT Scan Image Dataset for Cystic and Non-Cystic Classification"
+version: 1.0.0
+doi: 10.17632/vvt47jv4ky.1
+date-released: 2026-06-23
+url: "https://data.mendeley.com/datasets/vvt47jv4ky/1"
